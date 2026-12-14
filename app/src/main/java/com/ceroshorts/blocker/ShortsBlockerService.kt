@@ -90,9 +90,9 @@ class ShortsBlockerService : AccessibilityService() {
         if (System.currentTimeMillis() < unlockedUntil) return
 
         val guardNodes = root.findAccessibilityNodeInfosByText("CeroShorts")
-        val dangerNodes = root.findAccessibilityNodeInfosByText("Desinstalar") +
-            root.findAccessibilityNodeInfosByText("Forzar detención") +
-            root.findAccessibilityNodeInfosByText("Usar CeroShorts")
+        val dangerNodes = (root.findAccessibilityNodeInfosByText("Desinstalar") ?: emptyList()) +
+            (root.findAccessibilityNodeInfosByText("Forzar detención") ?: emptyList()) +
+            (root.findAccessibilityNodeInfosByText("Usar CeroShorts") ?: emptyList())
 
         if (!guardNodes.isNullOrEmpty() && dangerNodes.isNotEmpty()) {
             performGlobalAction(GLOBAL_ACTION_HOME)
