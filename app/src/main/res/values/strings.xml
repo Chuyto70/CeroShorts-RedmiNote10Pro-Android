@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CeroShorts</string>
+    <string name="accessibility_service_description">Detecta y bloquea automáticamente el acceso a YouTube Shorts en tu Redmi Note 10 Pro.</string>
+</resources>
